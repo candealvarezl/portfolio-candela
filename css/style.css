@@ -43,3 +43,4 @@ h1 span{display:inline-block;animation:entra .7s both}
 @keyframes aparece{from{opacity:0;transform:translateY(12px)}}
 #res{background:var(--card);border:2px solid var(--blue);border-radius:20px;padding:22px;margin-top:16px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+summary img[src$="ds-clothing.png"]{background:#1d1b3a}
