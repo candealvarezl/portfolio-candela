@@ -50,3 +50,8 @@ header p{margin-left:auto;margin-right:auto}
 header .pasos{justify-content:center}
 h1{font-size:clamp(2.8rem,7vw,5.2rem)}
 header p{text-wrap:balance}
+@media(max-width:480px){
+  nav{gap:12px;font-size:.88rem;padding:12px 6px}
+  header .pasos{gap:6px}
+  header .pasos button{font-size:.85rem;padding:7px 10px}
+}
